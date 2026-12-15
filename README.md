@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Python & HTML<br>👯 I’m currently collaborate with Muhammad-haseeb07<br>🌱 I’m currently learning AI & ML
+🔭 I’m currently working on Python & HTML<br>👯 I’m currently collaborate with Muhammad-haseeb07 & Huzaifaaqeel468<br>🌱 I’m currently learning AI & ML
 
 
 ## 🌐 Socials:
